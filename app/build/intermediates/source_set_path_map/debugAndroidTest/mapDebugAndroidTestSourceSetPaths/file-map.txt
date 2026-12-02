@@ -1,0 +1,4 @@
+jp.example.screendistance.test.app-androidTest-0 C:\Users\user\Documents\ScreenDistanceAndroid\app\build\generated\res\resValues\androidTest\debug
+jp.example.screendistance.test.app-mergeDebugAndroidTestResources-1 C:\Users\user\Documents\ScreenDistanceAndroid\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+jp.example.screendistance.test.app-mergeDebugAndroidTestResources-2 C:\Users\user\Documents\ScreenDistanceAndroid\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+jp.example.screendistance.test.app-debugAndroidTest-3 C:\Users\user\Documents\ScreenDistanceAndroid\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
